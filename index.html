@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Leftiny B. Anieves | My Portfolio</title>
+
+    <style>
+        {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: linear-gradient(135deg, #fce4ec, #fff5e9, #f8dce5);
+            color: #573b46;
+            line-height: 1.7;
+        }
+
+        
+        header {
+            background: linear-gradient(135deg, #a64d68, #d98da4, #eab6c5);
+            color: white;
+            text-align: center;
+            padding: 75px 20px;
+        }
+
+        header h1 {
+            font-size: 42px;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+        }
+
+        header p {
+            color: #fff0f4;
+            font-size: 16px;
+        }
+
+        .tagline {
+            margin-top: 15px;
+            font-style: italic;
+        }
+
+
+        .navbar {
+            background: #713b50;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .navbar ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .navbar a {
+            display: block;
+            padding: 16px 22px;
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .navbar a:hover {
+            background: #d98da4;
+            color: white;
+        }
+
+    
+        main {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 25px;
+        }
+
+        
+        .about {
+            background: #fffafa;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(100, 50, 70, 0.10);
+            border-left: 6px solid #c87591;
+            margin-bottom: 35px;
+        }
+
+        .about h2 {
+            color: #a64d68;
+            margin-bottom: 15px;
+        }
+
+        .about p {
+            margin-bottom: 12px;
+            color: #654b55;
+        }
+
+        
+        .exercise-heading {
+            text-align: center;
+            color: #a64d68;
+            margin-bottom: 10px;
+            font-size: 30px;
+        }
+
+        .subtitle {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #86616f;
+        }
+
+        .exercise-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .exercise-card {
+            background: #fffafa;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 18px rgba(100, 50, 70, 0.10);
+            border-top: 5px solid #d98da4;
+            transition: 0.3s;
+        }
+
+        .exercise-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 9px 25px rgba(100, 50, 70, 0.18);
+        }
+
+        .exercise-card h3 {
+            color: #a64d68;
+            margin-bottom: 12px;
+            font-size: 19px;
+        }
+
+        .exercise-card p {
+            color: #654b55;
+            font-size: 14px;
+            margin-bottom: 18px;
+        }
+
+        .exercise-number {
+            display: inline-block;
+            background: #f5d6e0;
+            color: #93465f;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        .view-button {
+            display: inline-block;
+            background: #a64d68;
+            color: white;
+            text-decoration: none;
+            padding: 9px 18px;
+            border-radius: 7px;
+            font-size: 13px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .view-button:hover {
+            background: #713b50;
+        }
+
+        
+        .quote-box {
+            background: linear-gradient(135deg, #a64d68, #d98da4);
+            color: white;
+            padding: 35px;
+            border-radius: 15px;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .quote-box h2 {
+            margin-bottom: 10px;
+        }
+
+        .quote-box p {
+            font-style: italic;
+        }
+
+        
+        footer {
+            background: #713b50;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 45px;
+        }
+
+        footer p {
+            font-size: 14px;
+            color: #fce4ec;
+        }
+
+    
+        @media screen and (max-width: 700px) {
+            header {
+                padding: 50px 15px;
+            }
+
+            header h1 {
+                font-size: 30px;
+            }
+
+            .navbar ul {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .exercise-grid {
+                grid-template-columns: 1fr;
+            }
+
+            main {
+                padding: 0 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Leftiny B. Anieves</h1>
+        <p>BSOA Student | Northwest Samar State University</p>
+        <p class="tagline">"Kung kaya nila, Ipagawa mo sa kanila."</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="exercise 1 https://www.facebook.com/share/v/1JG7BCxwAb/">exercise 1</a></li>
+            <li><a href="exercise 2.html">exercise 2</a></li>
+            <li><a href="exercise 3.html">exercise 3</a></li>
+            <li><a href="exercise 4.html">exercise 4</a></li>
+            <li><a href="exercise 5.html">exercise 5</a></li>
+            <li><a href="exercise 6.html">exercise 6</a></li>
+            <li><a href="exercise 7.html">exercise 7</a></li>
+            <li><a href="exercise 8.html">exercise 8</a></li>
+        </ul>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- ABOUT ME -->
+        <section class="about" id="about">
+            <h2>About Me</h2>
+
+            <p>
+                Hello! I am Leftiny B. Anieves, a Bachelor of Science
+                in Office Administration (BSOA) student at Northwest
+                Samar State University.
+            </p>
+
+            <p>
+                I am a student who continues to learn and improve
+                through different activities and experiences.
+                My studies help me develop my knowledge and skills
+                in office administration, communication, and
+                technology.
+            </p>
+
+            <p>
+                This website serves as my Web Development Portfolio.
+                It contains my different exercises and activities
+                that demonstrate what I have learned in HTML and CSS.
+            </p>
+        </section>
+
+        <!-- EXERCISES -->
+        <section id="exercises">
+
+            <h2 class="exercise-heading">My Web Development Exercises</h2>
+
+            <p class="subtitle">
+                Explore my activities and learning experiences.
+            </p>
+
+            <div class="exercise-grid">
+
+                <!-- EXERCISE 1 -->
+                <div class="exercise-card">
+                    <span class="exercise-number">EXERCISE 01</span>
+                    <h3>Video Introduction</h3>
+                    <p>
+                        This exercise features my personal video
+                        introduction submitted through Facebook.
+                    </p>
+                    <a href="exercise 1 https://www.facebook.com/share/v/1JG7BCxwAb/" class="view-button">
+                        View Exercise
+                    </a>
+                </div>
+
+                <!-- EXERCISE 2 -->
+                <div class="exercise-card">
+                    <span class="exercise-number">EXERCISE 02</span>
+                    <h3>Research Chapter 1</h3>
+                    <p>
+                        This exercise presents Chapter 1 of my research
+                        entitled "Corn plants belong to gramenia family and is scientifically known as
+        Zea mays Linn."
+                    </p>
+                    <a href="exercise 2.html" class="view-button">
+                        View Exercise
+                    </a>
+                </div>
+
+                <!-- EXERCISE 3 -->
+                <div class="exercise-card">
+                    <span class="exercise-number">EXERCISE 03</span>
+                    <h3>Formatted Text</h3>
+                    <p>
+                        This activity demonstrates different HTML
+                        text formatting tags such as mark, ins,
+                        del, sup, sub, and abbr.
+                    </p>
+                    <a href="exercise 3.html" class="view-button">
+                        View Exercise
+                    </a>
+                </div>
+
+                <!-- EXERCISE 4 -->
+                <div class="exercise-card">
+                    <span class="exercise-number">EXERCISE 04</span>
+                    <h3>Music and Video Feature</h3>
+                    <p>
+                        This exercise demonstrates the use of
+                        multimedia features in HTML, including
+                        music and video.
+                    </p>
+                    <a href="exercise 4.html" class="view-button">
+                        View Exercise
+                    </a>
+                </div>
+
+                <!-- EXERCISE 5 -->
+                <div class="exercise-card">
+                    <span class="exercise-number">EXERCISE 05</span>
+                    <h3>Daily Personal Schedule</h3>
+                    <p>
+                        This activity shows my daily personal
+                        activities and schedule from morning
+                        until evening.
+                    </p>
+                    <a href="exercise 5.html" class="view-button">
+                        View Exercise
+                    </a>
+                </div>
+
+                <!-- EXERCISE 6 -->
+                <div class="exercise-card">
+                    <span class="exercise-number">EXERCISE 06</span>
+                    <h3>Daily Lesson Plan</h3>
+                    <p>
+                        This exercise presents a sample daily
+                        lesson plan showing how a teacher
+                        organizes teaching activities.
+                    </p>
+                    <a href="exercise 6.html" class="view-button">
+                        View Exercise
+                    </a>
+                </div>
+
+                <!-- EXERCISE 7 -->
+                <div class="exercise-card">
+                    <span class="exercise-number">EXERCISE 07</span>
+                    <h3>My Journey as a College Student</h3>
+                    <p>
+                        This exercise shares my college journey,
+                        experiences, challenges, dreams, and
+                        goals as a student.
+                    </p>
+                    <a href="exercise 7.html" class="view-button">
+                        View Exercise
+                    </a>
+                </div>
+
+                <!-- EXERCISE 8 -->
+                <div class="exercise-card">
+                    <span class="exercise-number">EXERCISE 08</span>
+                    <h3>CSS Color Exercise</h3>
+                    <p>
+                        This activity demonstrates different CSS
+                        color values, including HEX, RGB, and RGBA,
+                        with different styled elements.
+                    </p>
+                    <a href="exercise 8.html" class="view-button">
+                        View Exercise
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- INSPIRATION -->
+        <section class="quote-box" id="inspiration">
+            <h2>A Little Reminder</h2>
+            <p>
+                "Every expert was once a beginner.
+                Keep learning, keep growing, and never give up."
+            </p>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Leftiny B. Anieves</p>
+        <p>Web Development Portfolio | BSOA Student</p>
+    </footer>
+
+</body>
+</html>

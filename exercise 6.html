@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Affidavit of Undertaking/Waiver</title>
+
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+            background-color: #eeeeee;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .paper {
+            width: 750px;
+            min-height: 1050px;
+            background-color: white;
+            margin: auto;
+            padding: 35px 55px;
+            box-sizing: border-box;
+            color: black;
+            font-size: 12px;
+        }
+
+        .header {
+            display: flex;
+            align-items: center;
+            border-bottom: 3px solid #26775c;
+            padding-bottom: 12px;
+            margin-bottom: 12px;
+        }
+
+        .seal {
+            width: 65px;
+            height: 65px;
+            border: 3px double #26775c;
+            border-radius: 50%;
+            color: #26775c;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-size: 9px;
+            font-weight: bold;
+            margin-right: 15px;
+        }
+
+        .school-name {
+            color: #245c46;
+            font-size: 23px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            line-height: 1;
+        }
+
+        .school-sub {
+            font-size: 15px;
+            letter-spacing: 5px;
+        }
+
+        .motto {
+            font-size: 10px;
+            font-style: italic;
+            letter-spacing: 1px;
+        }
+
+        .republic {
+            margin-left: 50px;
+            font-weight: bold;
+            line-height: 1.5;
+        }
+
+        .title {
+            text-align: center;
+            margin-top: 18px;
+            margin-bottom: 15px;
+        }
+
+        .title h3 {
+            font-size: 13px;
+            margin: 0;
+        }
+
+        .title p {
+            margin: 3px;
+            font-size: 11px;
+            font-weight: bold;
+        }
+
+        .personal-info {
+            margin-bottom: 12px;
+            line-height: 1.7;
+        }
+
+        input[type="text"],
+        input[type="date"] {
+            border: none;
+            border-bottom: 1px solid black;
+            font-family: "Times New Roman", serif;
+            font-size: 12px;
+            outline: none;
+            background: transparent;
+        }
+
+        .long-input {
+            width: 100%;
+        }
+
+        .name-labels {
+            display: flex;
+            justify-content: space-around;
+            font-size: 10px;
+            font-style: italic;
+            font-weight: bold;
+        }
+
+        .address-label {
+            text-align: center;
+            font-size: 10px;
+            font-style: italic;
+        }
+
+        .paragraph {
+            display: flex;
+            gap: 12px;
+            margin-top: 18px;
+            line-height: 1.35;
+            text-align: justify;
+        }
+
+        .number {
+            font-weight: bold;
+            font-size: 13px;
+        }
+
+        .content {
+            flex: 1;
+        }
+
+        .requirements {
+            margin-top: 12px;
+            margin-left: 35px;
+            line-height: 1.5;
+        }
+
+        .requirements label {
+            display: block;
+        }
+
+        .requirements input {
+            margin-right: 5px;
+        }
+
+        .witness {
+            margin-top: 28px;
+            line-height: 1.6;
+        }
+
+        .signature {
+            text-align: right;
+            margin-top: 15px;
+            margin-right: 5px;
+        }
+
+        .signature input {
+            width: 220px;
+            text-align: center;
+        }
+
+        .signature p {
+            margin: 0;
+            font-weight: bold;
+        }
+
+        .approval {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+            line-height: 1.4;
+        }
+
+        .approval strong {
+            display: block;
+            margin-bottom: 20px;
+        }
+
+        .notary {
+            margin-top: 35px;
+            line-height: 2;
+            font-weight: bold;
+        }
+
+        .notary input {
+            width: 160px;
+        }
+
+        .footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 2px solid #26775c;
+            margin-top: 40px;
+            padding-top: 10px;
+            font-size: 10px;
+            color: #26775c;
+        }
+
+        .green-bar {
+            background-color: #26775c;
+            height: 25px;
+            margin: 20px -55px -35px;
+        }
+
+        button {
+            background-color: #26775c;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            cursor: pointer;
+            margin-top: 20px;
+            border-radius: 4px;
+        }
+
+        button:hover {
+            background-color: #18533e;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .paper {
+                width: 100%;
+                margin: 0;
+            }
+
+            button {
+                display: none;
+            }
+        }
+
+        @media screen and (max-width: 780px) {
+            .paper {
+                width: 100%;
+                padding: 25px;
+            }
+
+            .school-name {
+                font-size: 16px;
+            }
+
+            .school-sub {
+                font-size: 11px;
+            }
+
+            .green-bar {
+                margin-left: -25px;
+                margin-right: -25px;
+                margin-bottom: -25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="paper">
+
+    <!-- SCHOOL HEADER -->
+    <div class="header">
+        <div class="seal">
+            NWSSU<br>
+            SEAL
+        </div>
+
+        <div>
+            <div class="school-name">
+                NORTHWEST SAMAR
+            </div>
+            <div class="school-name school-sub">
+                STATE UNIVERSITY
+            </div>
+            <div class="motto">
+                Resilience • Integrity • Service • Excellence
+            </div>
+        </div>
+    </div>
+
+    <div class="republic">
+        REPUBLIC OF THE PHILIPPINES<br>
+        CALBAYOG CITY, SAMAR
+    </div>
+
+    <!-- FORM TITLE -->
+    <div class="title">
+        <h3>AFFIDAVIT OF UNDERTAKING/WAIVER</h3>
+        <p>(for Non-Submission of Required Admission Requirement)</p>
+    </div>
+
+    <!-- PERSONAL INFORMATION -->
+    <form>
+
+        <div class="personal-info">
+            I,
+            <input type="text" style="width: 260px;">
+            , of legal age,
+            <input type="text" style="width: 120px;">
+            , with residence and
+
+            <div class="name-labels">
+                <span>LASTNAME</span>
+                <span>FIRST NAME</span>
+                <span>MIDDLE INITIAL</span>
+                <span>NATIONALITY</span>
+            </div>
+
+            postal address
+            <input type="text" class="long-input">
+
+            <div class="address-label">
+                ADDRESS (UNIT/HOUSE NUMBER, STREET NAME, BARANGAY, SUBDIVISION, CITY/MUNICIPALITY,
+                PROVINCE/REGION, ZIP CODE)
+            </div>
+
+            after having been duly sworn in accordance with the law, do hereby depose and say THAT:
+        </div>
+
+        <!-- ITEM 1 -->
+        <div class="paragraph">
+            <div class="number">1.</div>
+            <div class="content">
+                I am a student applicant of Northwest Samar State University
+                (NwSSU), Rueda Ext., Brgy. Balud, Calbayog City,
+                Samar, Philippines.
+            </div>
+        </div>
+
+        <!-- ITEM 2 -->
+        <div class="paragraph">
+            <div class="number">2.</div>
+            <div class="content">
+                I understand that if I will be allowed to enroll this semester,
+                I will be <b>ON PROBATION</b> and I promise to submit
+                the original copies of the Admission Requirements listed below
+                before enrollment the following semester, to wit:
+
+                <div class="requirements">
+                    <label>
+                        <input type="checkbox">
+                        Honorable Dismissal/Transfer Credentials
+                    </label>
+
+                    <label>
+                        <input type="checkbox">
+                        Official Transcript of Records (For further studies)
+                    </label>
+
+                    <label>
+                        <input type="checkbox">
+                        Certificate of Good Moral Character
+                    </label>
+
+                    <label>
+                        <input type="checkbox">
+                        Certificate of Live Birth issued by PSA
+                    </label>
+
+                    <label>
+                        <input type="checkbox">
+                        Certificate of Marriage Contract issued by PSA
+                    </label>
+
+                    <label>
+                        <input type="checkbox">
+                        2"x 2" ID Picture (White Background + Name tag)
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <!-- ITEM 3 -->
+        <div class="paragraph">
+            <div class="number">3.</div>
+            <div class="content">
+                I understand that my enrollment is provisional and that the
+                University reserves the right to initiate action against me,
+                including filing criminal charges, if any information I have
+                provided or documents submitted are found to be fraudulent,
+                fabricated, or falsified.
+            </div>
+        </div>
+
+        <!-- ITEM 4 -->
+        <div class="paragraph">
+            <div class="number">4.</div>
+            <div class="content">
+                I understand that I <b>WILL NOT BE ALLOWED TO ENROLL AFTER
+                THE TWO (2) SEMESTERS</b> if I am not able to comply with
+                the required admission requirements.
+            </div>
+        </div>
+
+        <!-- ITEM 5 -->
+        <div class="paragraph">
+            <div class="number">5.</div>
+            <div class="content">
+                I further promise to <b>WAIVE MY RIGHT TO RECEIVE AND DEMAND
+                CREDITS</b> and/or DOCUMENTS for work done at Northwest
+                Samar State University, Calbayog City, until I can fully
+                satisfy the above-mentioned deficiencies.
+            </div>
+        </div>
+
+        <!-- ITEM 6 -->
+        <div class="paragraph">
+            <div class="number">6.</div>
+            <div class="content">
+                I am voluntarily executing the foregoing UNDERTAKING / WAIVER
+                in the order for the University to proceed with my enrollment
+                and I fully understood the contents thereof.
+            </div>
+        </div>
+
+        <!-- WITNESS -->
+        <div class="witness">
+            IN WITNESS WHEREOF, I have hereunto set my hand this
+            <input type="text" style="width: 45px;">
+            day of
+            <input type="text" style="width: 120px;">
+            at
+            <input type="text" style="width: 110px;">
+        </div>
+
+        <!-- AFFIANT SIGNATURE -->
+        <div class="signature">
+            <input type="text">
+            <p>AFFIANT</p>
+        </div>
+
+        <!-- APPROVAL SECTION -->
+        <div class="approval">
+            <div>
+                <strong>NOTED:</strong>
+                <b>ELIZA V. GAMUSA, Ph.D.</b><br>
+                Director, SAP
+            </div>
+
+            <div>
+                <strong>APPROVED:</strong>
+                <b>RAMIL S. CATAMORA, Ed.D.</b><br>
+                Vice President for Academic Affairs
+            </div>
+        </div>
+
+        <!-- NOTARY SECTION -->
+        <div class="notary">
+            SUBSCRIBE AND SWORN TO before me this
+            <input type="text">
+            <input type="text">
+            in
+            <br>
+
+            <input type="text">
+            the affiant exhibited his/her
+            <input type="text">
+        </div>
+
+        <!-- FOOTER -->
+        <div class="footer">
+            <div>
+                Rueda Street, Calbayog City<br>
+                Samar, Philippines 6710
+            </div>
+
+            <div>
+                063 055 533957<br>
+                www.nwssu.edu.ph
+            </div>
+
+            <div>
+                info@nwssu.edu.ph
+            </div>
+        </div>
+
+        <div class="green-bar"></div>
+
+        <center>
+            <button type="button" onclick="window.print()">
+                Print Form
+            </button>
+        </center>
+
+    </form>
+
+</div>
+
+</body>
+</html>
